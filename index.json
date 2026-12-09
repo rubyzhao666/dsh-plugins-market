@@ -138,12 +138,12 @@
       },
       "versions": [
         {
-          "version": "0.5.2",
+          "version": "0.5.3",
           "publishTimestamp": 1794273673,
           "source": {
             "type": "git",
             "url": "https://github.com/rubyzhao666/dsh-paper2html",
-            "commit": "16124884526eb830e8dec3c34948c3caa9267d54"
+            "commit": "e6b2eb2b194e4c026787be88b4bca3672cc1e526"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2 <0.3.0"
